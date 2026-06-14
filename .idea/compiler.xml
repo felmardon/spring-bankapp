@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="bankapp-domain" />
+        <module name="bankapp-core" />
+        <module name="bankapp-reactive" />
+        <module name="bankapp-web" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="bankapp-core" options="-parameters" />
+      <module name="bankapp-domain" options="-parameters" />
+      <module name="bankapp-reactive" options="-parameters" />
+      <module name="bankapp-web" options="-parameters" />
+      <module name="spring-bankapp" options="-parameters" />
+    </option>
+  </component>
+</project>

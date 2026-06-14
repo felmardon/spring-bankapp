@@ -1,0 +1,46 @@
+# ──────────────────────────────────────────────
+#  Spring BankApp — Application Configuration
+#
+#  Replaces the dozens of scattered applicationContext.xml,
+#  *.properties, and @Configuration-level DataSource beans
+#  from the original 19 chapters.
+# ──────────────────────────────────────────────
+
+spring:
+  application:
+    name: spring-bankapp
+
+  # ── DataSource (H2 in dev, swap for Postgres/MySQL in prod) ──
+  datasource:
+    url: jdbc:h2:mem:bankappdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  # ── H2 Console (dev only) ──
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  # ── JPA / Hibernate ──
+  jpa:
+    hibernate:
+      ddl-auto: create-drop          # auto-create schema from entities
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false               # best practice: disable OSIV
+
+# ── Logging ──
+logging:
+  level:
+    com.bankapp: DEBUG
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+
+# ── Server ──
+server:
+  port: 8080

@@ -1,0 +1,7 @@
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-domain/src/main/java/com/bankapp/domain/BankAccountDetails.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-domain/src/main/java/com/bankapp/domain/CustomerRegistrationDetails.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-domain/src/main/java/com/bankapp/domain/CustomerRequestDetails.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-domain/src/main/java/com/bankapp/domain/FixedDepositDetails.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-domain/src/main/java/com/bankapp/exception/NoFixedDepositFoundException.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-domain/src/main/java/com/bankapp/exception/NotEnoughBalanceException.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-domain/src/main/java/com/bankapp/exception/ValidationException.java

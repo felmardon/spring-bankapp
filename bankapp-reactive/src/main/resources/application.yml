@@ -1,0 +1,22 @@
+# ──────────────────────────────────────────────
+#  BankApp Reactive — Application Configuration
+#  Runs on port 8081 alongside the MVC app on 8080
+# ──────────────────────────────────────────────
+
+server:
+  port: 8081
+
+spring:
+  application:
+    name: spring-bankapp-reactive
+
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: bankappdb
+
+logging:
+  level:
+    com.bankapp.reactive: DEBUG
+    org.springframework.data.mongodb: DEBUG

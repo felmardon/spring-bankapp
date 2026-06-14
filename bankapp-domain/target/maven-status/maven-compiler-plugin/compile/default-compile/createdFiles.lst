@@ -1,0 +1,7 @@
+com/bankapp/exception/ValidationException.class
+com/bankapp/domain/BankAccountDetails.class
+com/bankapp/domain/CustomerRegistrationDetails.class
+com/bankapp/exception/NotEnoughBalanceException.class
+com/bankapp/domain/CustomerRequestDetails.class
+com/bankapp/exception/NoFixedDepositFoundException.class
+com/bankapp/domain/FixedDepositDetails.class

@@ -1,0 +1,10 @@
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/BankApplication.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/config/WebConfig.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/controller/BankAccountRestController.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/controller/FixedDepositRestController.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/controller/RestExceptionHandler.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/dto/BankAccountRequest.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/dto/ErrorResponse.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/dto/FixedDepositRequest.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/interceptor/RequestLoggingInterceptor.java
+/Users/FelipeMardones_1/IdeaProjects/spring-bankapp/bankapp-web/src/main/java/com/bankapp/security/SecurityConfig.java

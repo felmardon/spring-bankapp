@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.bankapp</groupId>
+        <artifactId>spring-bankapp</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>bankapp-domain</artifactId>
+    <name>BankApp Domain</name>
+    <description>
+        Shared domain entities, DTOs, and exceptions.
+        This module has zero Spring Boot runtime dependencies —
+        it only uses the JPA and Bean Validation APIs so it can be
+        consumed by both the servlet (bankapp-web) and reactive
+        (bankapp-reactive) modules.
+    </description>
+
+    <dependencies>
+        <!-- JPA annotations (@Entity, @Id, @ManyToOne, etc.) -->
+        <dependency>
+            <groupId>jakarta.persistence</groupId>
+            <artifactId>jakarta.persistence-api</artifactId>
+        </dependency>
+
+        <!-- Bean Validation annotations (@Min, @Max, @NotBlank, @Email, etc.) -->
+        <dependency>
+            <groupId>jakarta.validation</groupId>
+            <artifactId>jakarta.validation-api</artifactId>
+        </dependency>
+
+        <!-- Jackson annotations (@JsonManagedReference, @JsonBackReference) -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-annotations</artifactId>
+        </dependency>
+    </dependencies>
+</project>
